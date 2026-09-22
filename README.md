@@ -1,4 +1,4 @@
-# Development and External Validation of Explainable Machine Learning Models for Cardiovascular Disease Prediction
+# Explainable Machine Learning for Heart Failure Mortality Prediction: Comparative Modeling, Leakage-Aware Validation, and Independent Cardiovascular Benchmarking
 
 Farhana Chaudhry1,a, Edmund Fosu Agyemang1,a, Daniela Candanedo2, Taylor Franks2, 
 Bailey Taylor2, Kevin Siliezar2, Desmond Yemeh1, Ema Akter1, Adeshola Lawal1,
